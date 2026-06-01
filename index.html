@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<body>
+    <div class="container">
+        <h1>Weatherly</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Ingrese ciudad"
+            >
+
+            <button id="searchBtn">
+                Buscar
+            </button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            🌤️ Loading weather...
+        </div>
+
+        <div id="weatherCard" class="weather-card">
+
+            <div id="weatherIcon">🌤️</div>
+
+            <h2 id="cityName">Search a city</h2>
+
+            <p id="temperature">--°C</p>
+
+            <div class="temp-range">
+                <span id="tempMax">Max: --°C</span>
+                <span id="tempMin">Min: --°C</span>
+            </div>
+
+            <p id="feelsLike">Sensacion Termica: --°C</p>
+
+            <p id="description">Weather information</p>
+
+            <p id="humidity"></p>
+
+            <p id="wind"></p>
+
+        </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>
